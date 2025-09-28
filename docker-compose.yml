@@ -1,0 +1,13 @@
+version: '3.8'
+
+services:
+  box_counter:
+    build: .
+    container_name: box_counter
+    volumes:
+      - ./images:/app/images
+      - ./results:/app/results
+      - ./main.py:/app/main.py
+    working_dir: /app
+    command: python main.py
+

@@ -1,0 +1,10 @@
+ultralytics==8.0.215
+opencv-python==4.8.1.78
+numpy==1.24.3
+pandas==2.0.3
+torch==2.0.1
+torchvision==0.15.2
+matplotlib==3.7.2
+Pillow==10.0.0
+pyyaml==6.0
+tqdm==4.65.0
